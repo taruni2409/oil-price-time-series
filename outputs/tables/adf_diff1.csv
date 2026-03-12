@@ -1,0 +1,2 @@
+series,adf_statistic,p_value,used_lags,n_obs,critical_values
+first_difference,-4.54146017348668,0.000165364598609587,16,482,"{'1%': np.float64(-3.4439899743408136), '5%': np.float64(-2.8675550551408353), '10%': np.float64(-2.569973792117904)}"
